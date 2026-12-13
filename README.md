@@ -34,9 +34,17 @@ Gosto de explorar como o código guarda as escolhas de quem usa um programa. No 
 
 ## Minhas próximas missões
 
-- **Na UNICAP**, aprofundar meus estudos de algoritmos e estruturas de dados e aplicar esses conceitos nos meus projetos em C.
-- **No desenvolvimento web**, conectar uma interface em TypeScript a uma API em C# e .NET com um banco de dados SQL.
-- **No primeiro estágio**, aprender com revisões de código e contribuir em equipe usando Git e GitHub.
+### 01 · De uma tela a outra
+
+Hoje, os corações do Kenai e da Nali ficam no navegador. Quero aprender a sincronizar esse progresso com uma API em C# e .NET para você continuar a brincadeira em outro aparelho.
+
+### 02 · Uma busca mais rápida
+
+Qual é o jeito mais rápido de encontrar um vídeo no Streambin? Quero comparar a busca registro por registro com uma busca por índice em C e medir o tempo de cada uma conforme o catálogo cresce.
+
+### 03 · Meu primeiro estágio
+
+Quero criar uma tela em equipe, do primeiro esboço até o teste com quem vai usá-la.
 
 <img src="./assets/divider.png" width="100%" alt="">
 
